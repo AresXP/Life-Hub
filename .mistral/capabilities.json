@@ -2,6 +2,7 @@
   "schemaVersion": 4,
   "requested": [
     "mistralai-capabilities/backend/fastapi",
+    "mistralai-capabilities/backend/workflows",
     "mistralai-capabilities/database/postgres",
     "mistralai-capabilities/deployment/apps",
     "mistralai-capabilities/frontend/tanstack-start"
@@ -13,6 +14,10 @@
     },
     {
       "capability": "mistralai-capabilities/backend/fastapi",
+      "version": "0.1.99"
+    },
+    {
+      "capability": "mistralai-capabilities/backend/workflows",
       "version": "0.1.99"
     },
     {
@@ -37,6 +42,10 @@
     },
     {
       "capability": "mistralai-capabilities/feature/fastapi-tanstack-start",
+      "version": "0.1.99"
+    },
+    {
+      "capability": "mistralai-capabilities/feature/fastapi-workflows",
       "version": "0.1.99"
     },
     {

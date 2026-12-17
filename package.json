@@ -48,12 +48,14 @@
   "dependencies": {
     "@mistralai-capabilities/backend-cli": "0.1.99",
     "@mistralai-capabilities/backend-fastapi": "0.1.99",
+    "@mistralai-capabilities/backend-workflows": "0.1.99",
     "@mistralai-capabilities/base-core": "0.1.99",
     "@mistralai-capabilities/database-postgres": "0.1.99",
     "@mistralai-capabilities/deployment-apps": "0.1.99",
     "@mistralai-capabilities/deployment-apps-fastapi": "0.1.99",
     "@mistralai-capabilities/feature-fastapi-postgres": "0.1.99",
     "@mistralai-capabilities/feature-fastapi-tanstack-start": "0.1.99",
+    "@mistralai-capabilities/feature-fastapi-workflows": "0.1.99",
     "@mistralai-capabilities/frontend-tanstack-start": "0.1.99"
   }
 }
