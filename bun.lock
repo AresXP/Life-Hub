@@ -7,12 +7,14 @@
       "dependencies": {
         "@mistralai-capabilities/backend-cli": "0.1.99",
         "@mistralai-capabilities/backend-fastapi": "0.1.99",
+        "@mistralai-capabilities/backend-workflows": "0.1.99",
         "@mistralai-capabilities/base-core": "0.1.99",
         "@mistralai-capabilities/database-postgres": "0.1.99",
         "@mistralai-capabilities/deployment-apps": "0.1.99",
         "@mistralai-capabilities/deployment-apps-fastapi": "0.1.99",
         "@mistralai-capabilities/feature-fastapi-postgres": "0.1.99",
         "@mistralai-capabilities/feature-fastapi-tanstack-start": "0.1.99",
+        "@mistralai-capabilities/feature-fastapi-workflows": "0.1.99",
         "@mistralai-capabilities/frontend-tanstack-start": "0.1.99",
       },
       "devDependencies": {
@@ -196,6 +198,8 @@
 
     "@mistralai-capabilities/backend-fastapi": ["@mistralai-capabilities/backend-fastapi@0.1.99", "", {}, "sha512-cDbeEZgEqUEnin/+N6ZkAmmOebCQM4DwXj26O3sl3zOWTPXAyfVe5RFR7HZRavuproag4NmRQ4pLIDNzB4iTxg=="],
 
+    "@mistralai-capabilities/backend-workflows": ["@mistralai-capabilities/backend-workflows@0.1.99", "", {}, "sha512-32MS/HtjRk7dZ2xFV7OKd6EdwripI1IsAxyKbBn69YjGMk8yixndSaHwBduSSW+Hu+MFfka2PDN36xbFKqUz/g=="],
+
     "@mistralai-capabilities/base-core": ["@mistralai-capabilities/base-core@0.1.99", "", {}, "sha512-FloLdqMmxII6LP5TdUde+Na01yvp7OTV0g4LtiUg+WTHnBoy6NxtEizny3KHm59wQGd6bMJbdUCYGB8Zcqw1cA=="],
 
     "@mistralai-capabilities/database-postgres": ["@mistralai-capabilities/database-postgres@0.1.99", "", {}, "sha512-CPAEPUqFnBcNexIkzLZT2rr061GSuVMqadirG09o3vO3RsfHl0X5/DP9y+BZYUbC1O0cZ8LrKbxhR2xA1MqEMQ=="],
@@ -207,6 +211,8 @@
     "@mistralai-capabilities/feature-fastapi-postgres": ["@mistralai-capabilities/feature-fastapi-postgres@0.1.99", "", {}, "sha512-S3dztyweXtqk3/HjP5o/TCz7n0G9bgWe+7uuHs0Tl8gzdYbzOF1EHXoBi1OoeVq0uWvoGPe94IDQqxgNOpRJOw=="],
 
     "@mistralai-capabilities/feature-fastapi-tanstack-start": ["@mistralai-capabilities/feature-fastapi-tanstack-start@0.1.99", "", {}, "sha512-Gzf4c6wibP154y5D/L4AlFw80gjd0VxR7Boob1G9VZAwd+/UqGLT7v7Dci/SLszcHcuFmZkWhG5CC5ewC55pMQ=="],
+
+    "@mistralai-capabilities/feature-fastapi-workflows": ["@mistralai-capabilities/feature-fastapi-workflows@0.1.99", "", {}, "sha512-+ktnzl3ooOwofKg6UU7ZBoeS9rDZMeINi9hi8FLunSy2rO8CxTlC1FBo8m57BRpeqay2kJResKz1fctj/MUJhw=="],
 
     "@mistralai-capabilities/frontend-tanstack-start": ["@mistralai-capabilities/frontend-tanstack-start@0.1.99", "", {}, "sha512-A53sA34A/wp9/P2rqmhmgaKftCgf/QtIU/nuEXFuDGJUImPQVjAQ7K+BMDuKXJG4aoqhK6R5pVzJED02NGNGMQ=="],
 
